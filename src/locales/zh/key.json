@@ -1,0 +1,47 @@
+{
+	"props": {
+		"key": "密钥",
+		"indexes": "索引",
+		"actions": "行为"
+	},
+	"form": {
+		"title": {
+			"create": "新增密钥",
+			"edit": "更新密钥"
+		},
+		"uid": {
+			"placeholder": "留空以通过 Meilisearch 生成随机 uid"
+		},
+		"name": {
+			"placeholder": "命名你的密钥"
+		},
+		"description": {
+			"placeholder": "添加可选的密钥描述"
+		},
+		"indexes": {
+			"placeholder": "选择允许的索引",
+			"tip": "保留此选项为空表示允许所有索引"
+		},
+		"actions": {
+			"placeholder": "选择允许的行为",
+			"tip": "保留此选项为空表示允许所有行为"
+		},
+		"expiresAt": {
+			"invalid": "无效的过期时间",
+			"placeholder": "！！UTC！！时间和格式必须为 YYYY-MM-DD HH:mm:ss",
+			"tip": "保留此选项为空意味着此密钥永远不会过期"
+		}
+	},
+	"delete": {
+		"title": "删除此密钥",
+		"tip": "确实要删除此项吗?"
+	},
+	"create": {
+		"title": "添加新密钥",
+		"fail": "创建失败，请检查任务! 🤥",
+		"submit": "创建此密钥"
+	},
+	"search": {
+		"placeholder": "搜索密钥信息"
+	}
+}
